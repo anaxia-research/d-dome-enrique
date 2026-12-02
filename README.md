@@ -9,6 +9,6 @@ theta_{n+1}.
 * `lean/`: Lean 4 + Mathlib certificate of the general identity, the sign lemma and the
   finite data (kernel-checked, standard axioms only).
 * `julia/`: exact Julia verification of all identities and interlacing relations for n <= 18,
-  of the local h-polynomial statements and of strict interlacing for n <= 40.
+  of the local h-polynomial statements for n <= 40 and of strict interlacing for n <= 31.
 
 Contact: egspl@proton.me

@@ -16,4 +16,4 @@ Local h-polynomial of the simplex (Section 9 of the paper):
 Strict interlacing (Section 7 of the paper):
 
 * `julia Strict.jl N NQ` checks, for 2 <= n <= N, that h_n and b_{n+1} have simple roots, that h_n is coprime to x^{n-1} h_n(1/x), to b_{n+1} and to theta_{n+1}, that h_{n-1} strictly interlaces h_n and a_n, and that b_{n+1} strictly interlaces h_n; for n <= NQ every pair of Q_{n-1} is checked to be strictly interlacing. Strict means interlacing with a gcd that is a power of x; negative controls with a common negative root are rejected.
-* `results_strict.txt`: output for N = 40, NQ = 18.
+* `results_strict.txt`: output for 2 <= n <= 31 (1388 checks, pairs of Q_{n-1} for n <= 18), run in three ranges.
