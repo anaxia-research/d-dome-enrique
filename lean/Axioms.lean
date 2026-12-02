@@ -5,3 +5,6 @@ import AntiprismLean
 #print axioms sign_transfer
 #print axioms AntiprismData.checks
 #print axioms AntiprismData.table_h7
+#print axioms sign_transfer_strict
+#print axioms sum_pos_of_one_pos
+#print axioms strict_chain_count
