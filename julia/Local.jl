@@ -1,4 +1,4 @@
-# Exact checks for the local h-polynomial of the antiprism triangulation (Section 10 of the paper).
+# Exact checks for the local h-polynomial of the antiprism triangulation (Section 9 of the paper).
 include(joinpath(@__DIR__, "Antiprism.jl"))
 using .Antiprism
 const P = Vector{BigInt}
